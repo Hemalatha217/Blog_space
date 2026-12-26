@@ -21,7 +21,7 @@ Blog Space is a simple blogging website where users can write, share and read bl
 ## Design
 - Tool: Figma
 - Style: White and grey wireframes
-- Figma link: add-your-link-here
+- Figma link: https://www.figma.com/design/LjmdmYKz9m0OI6CGgwNPLi/Blog?node-id=0-1&t=SUdzcSkzQofveHQX-1
 
 ## Project Status
 Wireframe and design stage. Development has not started yet.
